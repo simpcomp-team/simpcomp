@@ -4,7 +4,7 @@
 
 `simpcomp` is a GAP package for working with simplicial complexes.
 It allows the computation of many properties of simplicial
-complexes (such as the f-, g- and h-vecors, the face lattice,
+complexes (such as the f-, g- and h-vectors, the face lattice,
 the automorphism group, (co-)homology with explicit basis
 computation, intersection form, etc.) and provides the user with
 functions to compute new complexes from old (simplex links and
@@ -17,11 +17,11 @@ avoiding unnecessary computations, internally handles the vertex
 labeling of the complexes and insures the consistency of a
 simplicial complex throughout all operations. `simpcomp` relies on
 the GAP package `homology` for its homology computation, but also
-provides the user with an own (co-)homology algorithm in case
+provides the user with its own (co-)homology algorithm in case
 `homology` is not available. For automorphism group computation
 the GAP package `GRAPE` is used, which in turn uses the program
 `nauty` by Brendan McKay. An internal automorphism group
-calculation algorithm in used as fallback if `GRAPE` is not
+calculation algorithm is used as fallback if `GRAPE` is not
 available.
 
 ## License
@@ -377,7 +377,7 @@ simpcomp:
 ## Bugs
 
 
-We have thorougly tested simpcomp on errors. If you none the less encouter
+We have thoroughly tested simpcomp on errors. If you none the less encounter
 errors or inconsistencies when working with simpcomp, please contact the
 authors.
 

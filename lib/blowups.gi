@@ -496,7 +496,7 @@ end;
 ## the source code below. <P/>
 ##
 ## If the optional argument <C>mappingCyl</C> of type 
-## <C>SCIsSimplicialComplex</C> is given, this complex will be used to to 
+## <C>SCIsSimplicialComplex</C> is given, this complex will be used to 
 ## resolve the singularity <C>singularity</C>.<P/>
 ##
 ## Note that bistellar moves do not necessarily preserve any orientation. 

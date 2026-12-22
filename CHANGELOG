@@ -9,7 +9,7 @@
 
 07/06/2021 - Version 2.1.13: Major update
 - Made default complex representation shorter
-- Introduced "SCDetails" for longer representation pf complexes
+- Introduced "SCDetails" for longer representation of complexes
 - Removed large complexes from complex library
 - Updated manual
 
@@ -59,7 +59,7 @@
 
 20/05/2015 - Version 2.1.0: Major update, support for discrete 
              Morse theory added
-- Fixed bug in SCFVector, non-manifolds where treated like the simplex or the 
+- Fixed bug in SCFVector, non-manifolds were treated like the simplex or the 
   boundary of the simplex
 - Improved collapsing sequence (it is now using a Hasse diagram, 
   SCIntFunc.SCHasseDiagram())
@@ -97,8 +97,8 @@
 22/01/2013 - Version 1.6.0: Major update.
 - Added functions SCHeegaardSplitting, SCHeegaardSplittingSmallGenus and
   SCIsHeegaardSplitting to handle Heegaard splittings.
-- Added infinte series of d-tori SCSeriesTorus.
-- Added infinte series of lens spaces SCSeriesLensSpace.
+- Added infinite series of d-tori SCSeriesTorus.
+- Added infinite series of lens spaces SCSeriesLensSpace.
 - Fixed bug in SCLibDelete.
 - Recalculated examples of documentation.
 - Fixed inconsistency in SCsFromGroupExt (non-strongly connected
@@ -167,16 +167,16 @@
   in standard labelling 1..n (used to include combinatorial isomorphy).
 - Fixed bug in SCRelabel... functions. As a side-effect, function
   SCSortComplex was deprecated and is now gone.
-- Fixed serveral small bugs in the classification functions for
+- Fixed several small bugs in the classification functions for
   transitive manifolds with the prefix SCs...  -- now all manifolds
   should be found.
 - Heavily reworked SCsFromGroup...-functions, should be much faster now.
-- Added and changed a lot of new functionality reagarding infinite
+- Added and changed a lot of new functionality regarding infinite
   series of triangulations, function prefix SCSeries...
 - Changed file format to binary one. Note that SCSave/SCLoad now use
   the binary format. If you want to continue using XML, use
   SCSaveXML/SCLoadXML. The package falls back to old format where
-  neccessary.
+  necessary.
 - Fixed bugs in SCDetermineTopologicalType and SCSpanningTree reported
   by Jack Schmidt (thank you!). In some cases, the spanning tree was
   not computed correctly. SCDetermineTopological did not work
@@ -214,10 +214,10 @@
   contains ca. 650 manifolds and ca. 7000 pseudomanifolds, it indexes the
   properties IsManifold and IsPM and supports them in property-based searches.
 - SCExportLatexTable now uses SCFacets instead of SCFacetsEx and thus respects
-  vertex labelings. Take care not to choose to wild labels though, these are not
+  vertex labelings. Take care not to choose too wild labels though, these are not
   checked for latex compatibility during the export.
 - Changed naming scheme of automorphism groups -- StructureDescription is only
-  called if the group cannot be found in GAPs group libraries out of speed
+  called if the group cannot be found in GAP's group libraries out of speed
   considerations.
 - Fixed small error in SCIntFunc.ReadPermGroup resulting in an error when trying
   to load complexes with trivial automorphism groups

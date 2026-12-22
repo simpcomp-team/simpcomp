@@ -150,7 +150,7 @@
 	
 	<P/>
 
-	Since simplices are polytopes and, hence, simplicial complexes are polytopal complexes all of the terminology regarding simplicial complexes can be transfered from polytope theory.
+	Since simplices are polytopes and, hence, simplicial complexes are polytopal complexes all of the terminology regarding simplicial complexes can be transferred from polytope theory.
 		
 	</Section><Section Label="sec:geomcomb"><Heading>From geometry to combinatorics</Heading>
 	
@@ -158,7 +158,7 @@
 	
 	<P/>
 
-	One can also go the other way and assign an abstract simplicial complex to a geometrical one by identifying each simplex with its vertex set. This obviously defines a set of sets with a natural partial ordering given by the inclusion (a socalled <E>poset</E>).
+	One can also go the other way and assign an abstract simplicial complex to a geometrical one by identifying each simplex with its vertex set. This obviously defines a set of sets with a natural partial ordering given by the inclusion (a so-called <E>poset</E>).
 	
 	<P/>
 	
@@ -172,8 +172,8 @@
 	
 	<P/>
 
-	Let <M>v</M> be a vertex of <M>C</M>. The set of all facets that contain  <M>v</M> is called <E>star of <M>v</M> in <M>C</M></E> and
-	is denoted by star<M>_C(v)</M>. The subcomplex of star<M>_C(v)</M> that contains all faces not containing <M>v</M> is called  <E>link of <M>v</M> in <M>C</M></E>, written as lk<M>_C(v)</M>.
+	Let <M>v</M> be a vertex of <M>C</M>. The set of all facets that contain  <M>v</M> is called the <E>star of <M>v</M> in <M>C</M></E> and
+	is denoted by star<M>_C(v)</M>. The subcomplex of star<M>_C(v)</M> that contains all faces not containing <M>v</M> is called  the <E>link of <M>v</M> in <M>C</M></E>, written as lk<M>_C(v)</M>.
 	
 	<P/>
 	
@@ -212,7 +212,7 @@
 	<Item> The <M>f</M>-vector (<M>f_k</M> equals the number of <M>k</M>-faces of a simplicial complex), the <M>g</M>- and <M>h</M>-vector can be obtained from the <M>f</M>-vector via linear transformations.</Item>
 
 	<Mark>(Co-)Homology.</Mark>
-	<Item>The simplicical (co-)homology groups and Betti numbers.</Item>
+	<Item>The simplicial (co-)homology groups and Betti numbers.</Item>
 		
 	<Mark>Euler characteristic</Mark>
 	<Item>The Euler characteristic as the alternating sum over the Betti numbers / the <M>f</M>-vector.</Item>
@@ -240,7 +240,7 @@
 	
 	A polyhedral map <M>S \subset M</M> that entirely consists of facets <M>P_{i}</M> such that every tetrahedron contains at most one facet is called <E>discrete normal surface</E> of <M>M</M>.<Br/><Br/>
 	
-	The second author has recently investigated on the combinatorial theory of discrete normal surfaces, see <Cite Key="Spreer10NormSurfsCombSlic" />.
+	The second author has recently investigated the combinatorial theory of discrete normal surfaces, see <Cite Key="Spreer10NormSurfsCombSlic" />.
 
 	<P/>
 	<Alt Only="LaTeX"><![CDATA[
@@ -261,7 +261,7 @@
 	<Section Label="sec:MorseTheory">
 	<Heading>Polyhedral Morse theory and slicings</Heading>
 	
-	In the field of PL-topology Kühnel developed what one might call a polyhedral Morse theory (compare <Cite Key="Kuehnel95TightPolySubm" />, not to be confused with Forman's discrete Morse theory for cell complexes which is decribed in Section <Ref Chap="sec:DMT" />):<Br/><Br/>
+	In the field of PL-topology Kühnel developed what one might call a polyhedral Morse theory (compare <Cite Key="Kuehnel95TightPolySubm" />, not to be confused with Forman's discrete Morse theory for cell complexes which is described in Section <Ref Chap="sec:DMT" />):<Br/><Br/>
 	
 	Let <M>M</M> be a combinatorial <M>d</M>-manifold. A function <M>f:M \to \mathbb{R}</M> is called <E>regular simplexwise linear (rsl)</E> if <M>f(v) \neq f(w)</M> for any two vertices <M>w \neq v</M> and if <M>f</M> is linear when restricted to an arbitrary simplex of the triangulation.<Br/><Br/>
 	
@@ -314,7 +314,7 @@
 	</Section>
 	<Section Label="sec:DMT"><Heading>Discrete Morse theory</Heading>
 
-	For an introduction into Forman's discrete Morse theory see <Cite Key="Forman95DiscrMorseTheoryCellCompl" />, not to be confused with Banchoff and Kühnel's theory of regular simplexwise linear functions which is described in Section <Ref Chap="sec:MorseTheory" />).<Br/><Br/>
+	For an introduction to Forman's discrete Morse theory see <Cite Key="Forman95DiscrMorseTheoryCellCompl" />, not to be confused with Banchoff and Kühnel's theory of regular simplexwise linear functions which is described in Section <Ref Chap="sec:MorseTheory" />).<Br/><Br/>
 
 	</Section>
 	<Section Label="sec:tight"><Heading>Tightness and tight triangulations</Heading>
@@ -338,7 +338,7 @@
                 
   In dimension <M>d=2</M> the following are equivalent for a triangulated surface <M>S</M> on <M>n</M> vertices: (i) <M>S</M> has a complete edge graph <M>K_n</M>, (ii) <M>S</M> appears as a so called <E>regular case</E> in Heawood's Map Color Theorem <Cite Key="Ringel74MapColThm" />, compare <Cite Key="Kuehnel95TightPolySubm" /> and (iii) the induced piecewise linear embedding of <M>S</M> into Euclidean <M>(n-1)</M>-space has the two-piece property <Cite Key="Banchoff74TightPolyKBProjPMB" />, and it is tight  <Cite Key="Kuehnel95TightPolySubm" />.<Br/><Br/>
 
-  Kühnel investigated the tightness of combinatorial triangulations of manifolds also in higher dimensions and codimensions, see <Cite Key="Kuehnel94ManSkelConvPolyt" />. It turned out that the tightness of a combinatorial triangulation is closely related to the concept of <E>Hamiltonicity</E> of a polyhedral complexes (see <Cite Key="Kuehnel95TightPolySubm" />): A subcomplex <M>A</M> of a polyhedral complex <M>K</M> is called <E><M>k</M>-Hamiltonian</E> if <M>A</M> contains the full <M>k</M>-dimensional skeleton of <M>K</M> (not to be confused with the notion of a <M>k</M>-Hamiltonian graph). This generalization of the notion of a Hamiltonian circuit in a graph seems to be due to C.Schulz <Cite Key="Schulz94PolyhMnfPoly" />. A Hamiltonian circuit then becomes a special case of a <M>0</M>-Hamiltonian subcomplex of a <M>1</M>-dimensional graph or of a higher-dimensional complex.<Br/><Br/>
+  Kühnel investigated the tightness of combinatorial triangulations of manifolds also in higher dimensions and codimensions, see <Cite Key="Kuehnel94ManSkelConvPolyt" />. It turned out that the tightness of a combinatorial triangulation is closely related to the concept of <E>Hamiltonicity</E> of a polyhedral complex (see <Cite Key="Kuehnel95TightPolySubm" />): A subcomplex <M>A</M> of a polyhedral complex <M>K</M> is called <E><M>k</M>-Hamiltonian</E> if <M>A</M> contains the full <M>k</M>-dimensional skeleton of <M>K</M> (not to be confused with the notion of a <M>k</M>-Hamiltonian graph). This generalization of the notion of a Hamiltonian circuit in a graph seems to be due to C.Schulz <Cite Key="Schulz94PolyhMnfPoly" />. A Hamiltonian circuit then becomes a special case of a <M>0</M>-Hamiltonian subcomplex of a <M>1</M>-dimensional graph or of a higher-dimensional complex.<Br/><Br/>
 				
 	A triangulated <M>2k</M>-manifold that is a <M>k</M>-Hamiltonian subcomplex of the boundary complex of some higher dimensional simplex is a tight triangulation as Kühnel <Cite Key="Kuehnel95TightPolySubm" /> showed. Such a triangulation is also called <E><M>(k+1)</M>-neighborly triangulation</E> since any <M>k+1</M> vertices in a <M>k</M>-dimensional simplex are common neighbors. Moreover, <M>(k+1)</M>-neighborly triangulations of <M>2k</M>-manifolds are also referred to as <E>super-neighborly</E> triangulations -- in analogy with neighborly polytopes the boundary complex of a <M>(2k+1)</M>-polytope can be at most <M>k</M>-neighborly unless it is a simplex. Notice here that combinatorial <M>2k</M>-manifolds can go beyond <M>k</M>-neighborliness, depending on their topology.<Br/><Br/>
         

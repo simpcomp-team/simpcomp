@@ -56,7 +56,7 @@ end;
 ## <M>d</M>-dimensional simplicial complex upon success, <K>fail</K> 
 ## otherwise.</Returns>
 ## <Description>
-## Computes all multiplicity vectors of a rsl-function <C>f</C> on a simplicial
+## Computes all multiplicity vectors of an rsl-function <C>f</C> on a simplicial
 ## complex <C>c</C>. <C>f</C> is given as an ordered list 
 ## <M>(v_1 , \ldots v_n)</M> of all vertices  of <C>c</C> where <C>f</C> is 
 ## defined by <C>f</C><M>(v_i) = \frac{i-1}{n-1}</M>. The <M>i</M>-th entry 
@@ -129,7 +129,7 @@ end);
 ## <Meth Name="SCMorseNumberOfCriticalPoints" Arg="c, f"/>
 ## <Returns> an integer and a list upon success, <K>fail</K> otherwise.</Returns>
 ## <Description>
-## Computes the number of critical points of each index of a rsl-function 
+## Computes the number of critical points of each index of an rsl-function 
 ## <C>f</C> on a simplicial complex <C>c</C> as well as the total number of 
 ## critical points.
 ## <Example><![CDATA[
@@ -192,7 +192,7 @@ end);
 ## </Returns>
 ## <Description>
 ## Checks whether the rsl-function <C>f</C> is perfect on the simplicial 
-## complex <C>c</C> or not. A rsl-function is said to be perfect, if it has 
+## complex <C>c</C> or not. An rsl-function is said to be perfect, if it has 
 ## the minimum number of critical points, i. e. if the sum of its critical 
 ## points equals the sum of the Betti numbers of <C>c</C>.
 ## <Example><![CDATA[
@@ -257,7 +257,7 @@ end);
 ## <Returns> a facet list of a polyhedral complex or a <C>SCNormalSurface</C> 
 ## object upon success, <K>fail</K> otherwise.</Returns>
 ## <Description>
-## Returns the pre-image <M>f^{-1} (\alpha )</M> of a rsl-function <M>f</M> on 
+## Returns the pre-image <M>f^{-1} (\alpha )</M> of an rsl-function <M>f</M> on 
 ## the simplicial complex <Arg>complex</Arg> where <M>f</M> is given in the 
 ## second argument <Arg>slicing</Arg> by a partition of the set of vertices 
 ## <Arg>slicing</Arg><M>=[ V_1 , V_2 ]</M> such that <M>f(v_1)</M> 

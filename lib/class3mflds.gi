@@ -44,7 +44,7 @@ end);
 ## <Returns> a list of strings upon success, <K>fail</K> otherwise.</Returns>
 ## <Description>	
 ## Returns a list of all topological types that occur in the classification 
-## combinatorial 3-manifolds with transitive cyclic symmetry with <Arg>i</Arg> 
+## of combinatorial 3-manifolds with transitive cyclic symmetry with <Arg>i</Arg> 
 ## vertices.
 ## 
 ## See <Cite Key="Spreer11CyclicCombMflds"/> for more about the classification 

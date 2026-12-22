@@ -11,7 +11,7 @@
 ## <ManSection>
 ## <Var Name="SCBistellarOptions"/>
 ## <Description>
-## Record of global variables to adjust output an behavior of bistellar moves 
+## Record of global variables to adjust output and behavior of bistellar moves 
 ## in <Ref Func="SCIntFunc.SCChooseMove"/> and <Ref Func="SCReduceComplexEx"/> 
 ## respectively.
 ## <Enum>
@@ -893,7 +893,7 @@ end);
 ## otherwise.</Returns>
 ## <Description>
 ## Since the problem of finding a bistellar flip sequence that reduces a 
-## simplicial complex is undecidable, we have to use an heuristic approach to 
+## simplicial complex is undecidable, we have to use a heuristic approach to 
 ## choose the next move. <P/> 
 ## The implemented strategy <C>SCIntFunc.SCChooseMove</C> first tries to 
 ## directly remove vertices, edges, <M>i</M>-faces in increasing dimension etc. 
@@ -1877,7 +1877,7 @@ end);
 ## <K>true</K>  means that the complex is <C>k</C>-stacked and <K>false</K> 
 ## means that the complex cannot be <Arg>k</Arg>-stacked. A value of -1 means 
 ## that the question could not be decided. The second argument contains a 
-## simplicial complex that, in case of success, contains the trigangulated 
+## simplicial complex that, in case of success, contains the triangulated 
 ## <M>(d+1)</M>-ball <M>B</M> with <M>\partial B=S</M> and 
 ## <M>\operatorname{skel}_{d-k}(B)=\operatorname{skel}_{d-k}(S)</M>, 
 ## where <M>S</M> denotes the simplicial complex passed in 
@@ -2075,7 +2075,7 @@ end);
 ## moves chosen at random. By passing the optional array 
 ## <Arg>allowedmoves</Arg>, which has to be a dense array of integer values 
 ## of length <C>SCDim(complex)</C>, certain moves can be allowed or forbidden 
-## in the proccess. An entry <C>allowedmoves[i]=1</C> allows <M>(i-1)</M>-moves 
+## in the process. An entry <C>allowedmoves[i]=1</C> allows <M>(i-1)</M>-moves 
 ## and an entry <C>allowedmoves[i]=0</C> forbids <M>(i-1)</M>-moves in the 
 ## randomization process.<P />With optional positive integer argument 
 ## <Arg>rounds</Arg>, the amount of randomization can be controlled. The 

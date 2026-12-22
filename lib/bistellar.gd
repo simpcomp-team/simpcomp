@@ -9,7 +9,7 @@
 ## <#GAPDoc Label="bistellar">
 ## <Section Label="sec:bftheory"> <Heading>Theory</Heading>
 ##
-## Since two combinatorial manifolds are already considered distinct to each 
+## Since two combinatorial manifolds are already considered distinct from each 
 ## other as soon as they are not combinatorially isomorphic, a topological 
 ## PL-manifold is represented by a whole class of combinatorial manifolds. 
 ## Thus, a frequent question when working with combinatorial manifolds is 
@@ -82,11 +82,11 @@
 ## <M>(d-k)</M>-move <M>\kappa_{(\gamma,\delta)}</M> we have an inverse 
 ## bistellar <M>k</M>-move <M>\kappa^{-1}_{(\gamma,\delta)} = \kappa_{(\delta,\gamma)}</M> 
 ## such that <M>\kappa_{(\delta,\gamma)} ( \kappa_{(\gamma,\delta)} (M)) = M</M>.
-## If for two combinatorial manifolds <M>M</M> and <M>N</M> there exist a 
+## If for two combinatorial manifolds <M>M</M> and <M>N</M> there exists a 
 ## sequence of bistellar moves that transforms one into the other, <M>M</M> 
 ## and <M>N</M> are called <Emph>bistellarly equivalent</Emph>. So far 
 ## bistellar moves are local operations on combinatorial manifolds that change 
-## its combinatorial type. However, the strength of the concept in 
+## their combinatorial type. However, the strength of the concept in 
 ## combinatorial topology is a consequence of the following<Br/><Br/>
 ## 
 ## <B>Theorem</B> (Bistellar moves 
@@ -94,7 +94,7 @@
 ## Two combinatorial manifolds (pseudomanifolds) <M>M</M> and <M>N</M> are 
 ## PL homeomorphic if and only if they are bistellarly equivalent.<Br/><Br/>
 ## 
-## Unfortunately Pachners theorem does not guarantee that the search for a 
+## Unfortunately Pachner's theorem does not guarantee that the search for a 
 ## connecting sequence of bistellar moves between <M>M</M> and <M>N</M> 
 ## terminates. Hence, using bistellar moves, we can not prove that <M>M</M> 
 ## and <M>N</M> are not PL-homeomorphic. However, there is a very effective 
@@ -133,7 +133,7 @@
 ## 	</Alt><P/>
 ## Technical note: Since bistellar flips do not respect the combinatorial 
 ## properties of a complex, no attention to the original vertex labels is 
-## payed, i. e. the flipped complex will be relabeled whenever its vertex 
+## paid, i. e. the flipped complex will be relabeled whenever its vertex 
 ## labels become different from the standard labeling (for example after every 
 ## reverse 0-move).<P/>
 ## </Section>

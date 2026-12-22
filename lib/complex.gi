@@ -108,7 +108,7 @@ end;
 ## <K>fail</K> otherwise.</Returns>
 ## <Description>
 ## The function returns a list of known properties of <Arg>complex</Arg>
-## an lists some of these properties explicitly.
+## and lists some of these properties explicitly.
 ## <Example><![CDATA[
 ## gap> c:=SC([[1,2,3],[1,2,4],[1,3,4],[2,3,4]]);
 ## <SimplicialComplex: unnamed complex 1 | dim = 2 | n = 4>
@@ -896,7 +896,7 @@ end);
 ##<#GAPDoc Label="SCPropertiesDropped">
 ## <ManSection>
 ## <Func Name="SCPropertiesDropped" Arg="complex"/>
-## <Returns>a object of type <C>SCSimplicialComplex</C> upon success, 
+## <Returns>an object of type <C>SCSimplicialComplex</C> upon success, 
 ## <K>fail</K> otherwise.</Returns>
 ## <Description>
 ## An object of the type <C>SCSimplicialComplex</C> caches its previously 

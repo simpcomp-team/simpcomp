@@ -32,7 +32,7 @@
 ## <Arg>removeDoubleEntries</Arg> specifies whether the results are checked for 
 ## combinatorial isomorphism, preventing isomorphic entries. The argument 
 ## <Arg>outfile</Arg> specifies an output file containing all complexes found 
-## by the algorithm, if <Arg>outfile</Arg> is anything else than a string, not 
+## by the algorithm, if <Arg>outfile</Arg> is anything else than a string, no 
 ## output file is generated. The argument <Arg>maxLinkSize</Arg> determines a 
 ## maximal link size of any output complex. If <Arg>maxLinkSize</Arg><M>=0</M> 
 ## or if <Arg>maxLinkSize</Arg> is anything else than an integer the argument 

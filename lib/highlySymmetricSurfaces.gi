@@ -117,7 +117,7 @@ end;
 ## <Func Name="SCSeriesSymmetricTorus" Arg="p, q"/>
 ## <Returns>a <K>SCSimplicialComplex</K> object upon success, <K>fail</K> otherwise.</Returns>
 ## <Description>
-## Returns the equivarient triangulation of the torus <M>\{ 3,6 \}_{(p,q)}</M> with 
+## Returns the equivariant triangulation of the torus <M>\{ 3,6 \}_{(p,q)}</M> with 
 ## fundamental domain <M>(p,q)</M> on the <M>2</M>-dimensional integer lattice. 
 ## See <Cite Key="Brehm08EquivMapsTorus"/> for details.
 ## <Example><![CDATA[

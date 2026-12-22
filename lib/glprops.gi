@@ -94,7 +94,7 @@ end);
 ## <Meth Name="SCFundamentalGroup" Arg="complex"/>
 ## <Returns>a &GAP; fp group upon success, <K>fail</K> otherwise.</Returns>
 ## <Description>
-## Computes the first fundamental group of <Arg>complex</Arg>, which must be a connected simplicial complex, and returns it in form of a finitely presented group. The generators of the group are given as 2-tuples that correspond to the edges of <Arg>complex</Arg> in standard labeling. You can use GAP's <C>SimplifiedFpGroup</C> to simplify the group presenation.
+## Computes the first fundamental group of <Arg>complex</Arg>, which must be a connected simplicial complex, and returns it in form of a finitely presented group. The generators of the group are given as 2-tuples that correspond to the edges of <Arg>complex</Arg> in standard labeling. You can use GAP's <C>SimplifiedFpGroup</C> to simplify the group presentation.
 ## <Example><![CDATA[
 ## gap> list:=SCLib.SearchByName("RP^2");
 ## [ [ 3, "RP^2 (VT)" ], [ 262, "RP^2xS^1" ] ]
@@ -2889,7 +2889,7 @@ end);
 ## <Meth Name="SCHasInterior" Arg="complex"/>
 ## <Returns> <K>true</K> or <K>false</K> upon success, <K>fail</K> otherwise.</Returns>
 ## <Description>
-## Returns <K>true</K> if a simplicial complex <Arg>complex</Arg> that fulfills the weak pseudomanifold property has at least one <M>d-1</M>-face of valence <M>2</M>, i. e. if there exist at least one <M>d-1</M>-face that is not in the boundary of <Arg>complex</Arg>, if no such face can be found <K>false</K> is returned. It <Arg>complex</Arg> does not fulfill the weak pseudomanifold property <K>fail</K> is returned.
+## Returns <K>true</K> if a simplicial complex <Arg>complex</Arg> that fulfills the weak pseudomanifold property has at least one <M>d-1</M>-face of valence <M>2</M>, i. e. if there exists at least one <M>d-1</M>-face that is not in the boundary of <Arg>complex</Arg>, if no such face can be found <K>false</K> is returned. If <Arg>complex</Arg> does not fulfill the weak pseudomanifold property <K>fail</K> is returned.
 ## <Example><![CDATA[
 ## gap> c:=SC([[1,2,3,4],[1,2,3,5],[1,2,4,5],[1,3,4,5]]);;
 ## gap> SCHasInterior(c)
@@ -2945,7 +2945,7 @@ end);
 ## <Meth Name="SCIsEulerianManifold" Arg="complex"/>
 ## <Returns><K>true</K> or <K>false</K> upon success, <K>fail</K> otherwise.</Returns>
 ## <Description>
-## Checks whether a given simplicial complex <Arg>complex</Arg> is a Eulerian manifold or not, i. e. checks if all vertex links of <Arg>complex</Arg> have the Euler characteristic of a sphere. In particular the function returns <K>false</K> in case <Arg>complex</Arg> has a non-empty boundary.
+## Checks whether a given simplicial complex <Arg>complex</Arg> is an Eulerian manifold or not, i. e. checks if all vertex links of <Arg>complex</Arg> have the Euler characteristic of a sphere. In particular the function returns <K>false</K> in case <Arg>complex</Arg> has a non-empty boundary.
 ## <Example><![CDATA[
 ## gap> c:=SCBdSimplex(4);;
 ## gap> SCIsEulerianManifold(c);
@@ -3475,7 +3475,7 @@ end);
 ## <Description>
 ## Checks whether the simplicial complex <Arg>complex</Arg> that must be a combinatorial <M>d</M>-manifold is in the class <M>\mathcal{K}^k(d)</M>, <M>1\leq k\leq \lfloor\frac{d+1}{2}\rfloor</M>, of simplicial complexes that only have <M>k</M>-stacked spheres as vertex links, see <Cite Key="Effenberger09StackPolyTightTrigMnf" />. Note that it is not checked whether <Arg>complex</Arg> is a combinatorial manifold -- if not, the algorithm will not succeed.
 ## Returns <K>true</K> / <K>false</K> upon success. If <K>true</K> is returned this means that <Arg>complex</Arg> is at least <Arg>k</Arg>-stacked and thus that the complex is in the class <M>\mathcal{K}^k(d)</M>, i.e. all vertex links are <C>i</C>-stacked spheres. If <K>false</K> is returned the complex cannot be <Arg>k</Arg>-stacked. In some cases the question can not be decided. In this case <K>fail</K> is returned.<P/>
-## Internally calls <Ref Meth="SCIsKStackedSphere"/> for all links. Please note that this is a radomized algorithm that may give an indefinite answer to the membership problem.
+## Internally calls <Ref Meth="SCIsKStackedSphere"/> for all links. Please note that this is a randomized algorithm that may give an indefinite answer to the membership problem.
 ## <Example><![CDATA[
 ## gap> list:=SCLib.SearchByName("S^2~S^1"){[1..3]};;
 ## gap> c:=SCLib.Load(list[1][1]);;

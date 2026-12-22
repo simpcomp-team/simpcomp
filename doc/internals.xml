@@ -1,7 +1,7 @@
 <Chapter Label="chap:internals">
 <Heading><Package>simpcomp</Package> internals</Heading>
 
-The package <Package>simpcomp</Package> works with geometric objects for which the &GAP; object types <C>SCSimplicialComplex</C> and <C>SCNormalSurface</C> are defined and calculates properties of these objects via so called property handlers. This chapter describes how to extend <Package>simpcomp</Package> by writing own property handlers.
+The package <Package>simpcomp</Package> works with geometric objects for which the &GAP; object types <C>SCSimplicialComplex</C> and <C>SCNormalSurface</C> are defined and calculates properties of these objects via so called property handlers. This chapter describes how to extend <Package>simpcomp</Package> by writing your own property handlers.
 
 <P/>
 
@@ -72,13 +72,13 @@ end);
 When looking at the code one already sees the structure that such a handler needs to have:
 
 <Enum>
-<Item>Each property handler (a GAP operation) needs to be defined. This is done by the first line of code. Once an operation is defined, multiple methods can by implemented for various types of GAP objects (here two methods are implemented for the GAP object types <C>SCSimplicialComplex</C> and <C>SCNormalSurface</C>).</Item>
+<Item>Each property handler (a GAP operation) needs to be defined. This is done by the first line of code. Once an operation is defined, multiple methods can be implemented for various types of GAP objects (here two methods are implemented for the GAP object types <C>SCSimplicialComplex</C> and <C>SCNormalSurface</C>).</Item>
 
 <Item>First note that the validity of the arguments is checked by GAP. For example, the first method only accepts an argument of type <C>SCSimplicialComplex</C>.</Item>
 
 <Item>If the property was already computed, the GAP4 type system automatically returns the cached property avoiding unnecessary double calculations.</Item>
 
-<Item>If the property is not already known. it is computed and returned (and automatically cached by the GAP4 type system).</Item>
+<Item>If the property is not already known, it is computed and returned (and automatically cached by the GAP4 type system).</Item>
 </Enum>
 
 
@@ -89,7 +89,7 @@ When looking at the code one already sees the structure that such a handler need
 <Section Label="sec:prophandlerskel">
 <Heading>Writing a method for an attribute</Heading>
 
-This section provides the skeleton of a method that can be used when writing own methods:
+This section provides the skeleton of a method that can be used when writing your own methods:
 
 <Example><![CDATA[
 DeclareAttribute("SCMyPropertyHandler",SCPolyhedralComplex);
