@@ -48,7 +48,7 @@ Persons := [
       IsAuthor      := true,
       IsMaintainer  := true,
       Email         := "jonathan.spreer@sydney.edu.au",
-      WWWHome       := "http://www.tacet.de/Jonathan",
+      WWWHome       := "https://sites.google.com/view/jonathan-spreer/",
       PostalAddress := Concatenation( [
             "School of Mathematics and Statistics F07" ] ),
       Place         := "NSW 2006 Australia",
