@@ -257,7 +257,7 @@ end);
 ##<#GAPDoc Label="SCMailSend">
 ## <ManSection>
 ## <Func Name="SCMailSend" Arg="message [,starttime] [,forcesend]"/>
-## <Returns><K>true</K> when the message was sent, <K>false</K> if it was not send, <K>fail</K> upon an error.</Returns>
+## <Returns><K>true</K> when the message was sent, <K>false</K> if it was not sent, <K>fail</K> upon an error.</Returns>
 ## <Description>
 ## Tries to send an email to the address specified by <Ref Func="SCMailSetAddress" /> using the Unix program <C>mail</C>. The optional parameter <Arg>starttime</Arg> specifies the starting time (as the integer Unix timestamp) a calculation was started (then the duration of the calculation is included in the email), the optional boolean parameter <Arg>forcesend</Arg> can be used to force the sending of an email, even if this violates the minimal email sending interval, see <Ref Func="SCMailSetMinInterval" />.
 ## <Example><![CDATA[

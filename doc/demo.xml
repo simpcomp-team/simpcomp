@@ -111,7 +111,7 @@ gap> c7.AutomorphismGroupTransitivity;
 	
 		<Section Label="sec:DemoWorkingCompl">
 			<Heading>Working with a <C>SCSimplicialComplex</C> object</Heading>
-As described in Section <Ref Sect="sec:AcessSC" /> there are two several ways of accessing an object of type <C>SCSimplicialComplex</C>. An example for the two equivalent ways is given below. The preference will be given to the object oriented notation in this demo session. 
+As described in Section <Ref Sect="sec:AcessSC" /> there are two ways of accessing an object of type <C>SCSimplicialComplex</C>. An example for the two equivalent ways is given below. The preference will be given to the object oriented notation in this demo session. 
 
 The code listed below
 
@@ -369,7 +369,7 @@ gap> PrintArray(SCIntersectionForm(c));
 		<Section Label="sec:DemoBist">
 			<Heading>Bistellar flips</Heading>
 			
-			For a more detailed description of functions related to bistellar flips as well as a very short introduction into the topic, see Chapter <Ref Chap="chap:bistellar"/>.
+			For a more detailed description of functions related to bistellar flips as well as a very short introduction to the topic, see Chapter <Ref Chap="chap:bistellar"/>.
 			<Log>
 gap> beta4:=SCBdCrossPolytope(4);;    
 gap> s3:=SCBdSimplex(4);;             

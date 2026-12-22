@@ -369,7 +369,7 @@ end;
 ## <Description>
 ## Builds a discrete Morse function following Lutz and Benedetti's random
 ## discrete Morse theory approach: Faces are paired with free co-dimension one 
-## faces until now free faces remain. Then a critical face is removed at random.
+## faces until no free faces remain. Then a critical face is removed at random.
 ## See <Cite Key="Benedetti13RandomDMT" /> for details.
 ## <Example><![CDATA[
 ## gap> c:=SCBdSimplex(3);;
@@ -794,7 +794,7 @@ end);
 ## result is referred to by the Morse spectrum of <Arg>complex</Arg> and is 
 ## returned in form of a list containing all Morse vectors sorted by number of 
 ## critical points together with the actual vector of critical points and how 
-## often they ocurred (see <Cite Key="Benedetti13RandomDMT" /> for details).
+## often they occurred (see <Cite Key="Benedetti13RandomDMT" /> for details).
 ## <Example><![CDATA[
 ## gap> c:=SCSeriesTorus(2);;
 ## gap> f:=SCMorseSpec(c,30);

@@ -39,7 +39,7 @@
 ## To realize its complex library (see Section <Ref Chap="chap:libio" />), 
 ## <Package>simpcomp</Package> defines a &GAP; object type 
 ## <C>SCLibRepository</C> which provides the possibility to store, load, etc. 
-## any defined geometric object to and from the build-in complex library as 
+## any defined geometric object to and from the built-in complex library as 
 ## well as customized user libraries. In addition, a searching mechanism is 
 ## provided.<P/>
 ##
@@ -57,7 +57,7 @@
 ## subtypes of <C>SCPolyhedralComplex</C>: <C>SCSimplicialComplex</C> to 
 ## handle simplicial complexes and <C>SCNormalSurface</C> to deal with 
 ## discrete normal surfaces (slicings of dimension 2). Whenever possible, 
-## only one method per operations is implemented to deal with all subtypes 
+## only one method per operation is implemented to deal with all subtypes 
 ## of <C>SCPolyhedralComplex</C>, these functions are described in Chapter 
 ## <Ref Chap="chap:polyhedralcomplex"/>. For all other operations, the 
 ## different methods for <C>SCSimplicialComplex</C> and 
@@ -247,7 +247,7 @@
 ##	
 ## Apart from being a subtype of <C>SCPropertyObject</C>, an object of type 
 ## <C>SCSimplicialComplex</C> also behaves like a &GAP; <C>Set</C> type. The 
-## elements of the set are given by the facets of the simplical complex, 
+## elements of the set are given by the facets of the simplicial complex, 
 ## grouped by their dimensionality, i.e. if <C>complex</C> is an object of 
 ## type <C>SCSimplicialComplex</C>, <C>c[1]</C> refers to the 0-faces of 
 ## <C>complex</C>, <C>c[2]</C> to the 1-faces, etc.

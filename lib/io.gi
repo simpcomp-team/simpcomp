@@ -989,7 +989,7 @@ end;
 ## Exports the facet list of a given simplicial complex <Arg>complex</Arg> in 
 ## <C>Macaulay2</C> format to a file specified by <Arg>filename</Arg>. The 
 ## argument <Arg>ring</Arg> can either be the ring of integers (specified by 
-## <C>Integers</C>) or the ring of rationals (sepcified by <C>Rationals</C>). 
+## <C>Integers</C>) or the ring of rationals (specified by <C>Rationals</C>). 
 ## The optional boolean argument <Arg>alphalabels</Arg> labels the complex 
 ## with characters from <M>a, \dots ,z</M> in the exported file if a value of 
 ## <K>true</K> is supplied, while the standard labeling of the vertices is 
